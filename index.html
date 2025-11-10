@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labyrinthos Tarot Cards - Pembaca Keberuntungan Spiritual</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Labyrinthos Tarot Cards</h1>
+            <nav>
+                <ul id="primary-navigation">
+                    <li><a href="#home"><i class="fas fa-home"></i> Beranda</a></li>
+                    <li><a href="#about"><i class="fas fa-magic"></i> Tentang Kami</a></li>
+                    <li><a href="#spreads"><i class="fas fa-hat-wizard"></i> Pembacaan Tarot</a></li>
+                    <li><a href="#contact"><i class="fas fa-comments"></i> Kontak</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-nav-toggle" aria-controls="primary-navigation" aria-expanded="false">
+                <span class="sr-only">Menu</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <p class="subtitle">Jelajahi Misteri Masa Depan Anda</p>
+                <h2>Temukan Petunjuk Ilahi dari Kartu Tarot</h2>
+                <button class="cta-button" onclick="location.href='#spreads'">Mulai Pembacaan Sekarang <i class="fas fa-angle-double-right"></i></button>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h3>Apa yang Akan Terjadi di Hidup Anda?</h3>
+                <p>Biarkan energi kosmik membimbing pilihan Anda. Kami menawarkan interpretasi yang fokus pada pertumbuhan pribadi, potensi masa depan, dan pemahaman diri.</p>
+            </div>
+        </section>
+
+        <section id="spreads" class="spreads-section">
+            <div class="container">
+                <h3>Pilih Jenis Pembacaan Anda</h3>
+                <div class="spread-options">
+                    <div class="spread-card">
+                        <img src="images/2.png" alt="Pembacaan Satu Kartu">
+                        <h4>Satu Kartu 🃏</h4>
+                        <p>Fokus harian atau jawaban cepat untuk satu pertanyaan.</p>
+                        <button class="select-spread" data-spread="single">Pilih Ini</button>
+                    </div>
+                    <div class="spread-card">
+                        <img src="images/3.png" alt="Pembacaan Tiga Kartu">
+                        <h4>Tiga Kartu 💫</h4>
+                        <p>Masa Lalu, Masa Kini, Masa Depan. Analisis mendalam tentang situasi.</p>
+                        <button class="select-spread" data-spread="three">Pilih Ini</button>
+                    </div>
+                    <div class="spread-card">
+                        <img src="images/4.png"Celtic Cross Spread">
+                        <h4>Celtic Cross ✨</h4>
+                        <p>Pembacaan komprehensif 10 kartu untuk masalah kompleks.</p>
+                        <button class="select-spread" data-spread="celtic">Pilih Ini</button>
+                    </div>
+                </div>
+
+                <div id="tarot-reading-area" class="tarot-reading-area hidden">
+                    <hr>
+                    <h4><i class="fas fa-feather-alt"></i> Masukkan Pertanyaan Anda:</h4>
+                    <input type="text" id="question-input" placeholder="Apa yang ingin Anda ketahui tentang masa depan/situasi Anda?" maxlength="150">
+                    <button id="draw-cards-button">Ambil Kartu Keberuntungan <i class="fas fa-hand-pointer"></i></button>
+                    <p class="tip-text">Klik pada kartu setelah ditarik untuk membaliknya.</p>
+                    
+                    <div id="drawn-cards" class="drawn-cards">
+                        </div>
+                    
+                    <div id="reading-result" class="reading-result">
+                        </div>
+                    <button id="reset-reading" class="reset-button"><i class="fas fa-redo"></i> Ulangi Pembacaan</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h3>Konsultasi Personal</h3>
+                <p>Jika Anda memerlukan konsultasi tarot yang lebih personal dan mendalam, hubungi pemilik web kami secara langsung.</p>
+                <a href="https://wa.me/6283890492680" class="whatsapp-button" target="_blank">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Sekarang: 083890492680
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>Domain: Labyrinthostarotcards.com</p>
+                <p>&copy; 2023 Labyrinthos Tarot Cards. Semua Hak Cipta Dilindungi.</p>
+                <p>Dikelola oleh: Nindy Michellin Janika</p>
+                <p>Email: <a href="mailto:michellinjanika@gmail.com">michellinjanika@gmail.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="mobile-bottom-button hidden">
+        <button id="try-now-mobile" onclick="location.href='#spreads'">Try Now <i class="fas fa-arrow-up"></i></button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
